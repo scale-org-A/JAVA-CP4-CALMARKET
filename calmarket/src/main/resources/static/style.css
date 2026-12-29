@@ -1,0 +1,166 @@
+/* Reset */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f3f4f6;
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+header {
+    background: #2563eb;
+    color: white;
+    padding: 16px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+header h1 {
+    margin: 0;
+    font-size: 1.6rem;
+    font-weight: bold;
+}
+header nav a, header nav button {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 8px 14px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+}
+header nav a:hover, header nav button:hover {
+    opacity: 0.9;
+}
+
+/* Main */
+main {
+    flex-grow: 1;
+    padding: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+h2 {
+    font-size: 1.5rem;
+    margin-bottom: 16px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Cards / Containers */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+.card {
+    background: white;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 6px;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background 0.3s;
+}
+.btn-blue { background: #2563eb; }
+.btn-blue:hover { background: #1d4ed8; }
+
+.btn-green { background: #16a34a; }
+.btn-green:hover { background: #15803d; }
+
+.btn-yellow { background: #eab308; }
+.btn-yellow:hover { background: #ca8a04; }
+
+.btn-red { background: #dc2626; }
+.btn-red:hover { background: #b91c1c; }
+
+.btn-gray { background: #6b7280; }
+.btn-gray:hover { background: #4b5563; }
+
+/* Forms */
+form {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    max-width: 400px;
+    margin: 0 auto;
+    text-align: left;
+}
+form label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+form input, form select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-bottom: 16px;
+}
+form button {
+    width: 100%;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+}
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+th {
+    background: #f3f4f6;
+}
+tr:hover {
+    background: #f9fafb;
+}
+
+/* Footer */
+footer {
+    background: #1f2937;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    margin-top: auto;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    main {
+        padding: 16px;
+    }
+    .card {
+        padding: 20px;
+    }
+    form {
+        padding: 20px;
+    }
+    header div.container {
+        flex-direction: column;
+        gap: 10px;
+        align-items: flex-start;
+    }
+    header nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+}
